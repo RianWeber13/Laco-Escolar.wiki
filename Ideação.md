@@ -5,4 +5,13 @@
 # Listar requisitos funcionais e não funcionais de alto nível
 ## Funcionais 
 ### Cadastro e autenticação de usuários
-###Envio de mensagens entre pais e professores
+### Envio de mensagens entre pais e professores
+### Envio de atividades pelos professores
+### Notificações de eventos pela coordenação/secretaria
+### Solicitação e resposta de feedbacks acadêmicos
+## Não Funcionais
+### Segurança dos dados
+### Disponibilidade do sistema
+### Usabilidade/Facilidade
+### Compatibilidade com dispositivos móveis
+### Tempo de resposta
