@@ -16,7 +16,9 @@
 ### *Compatibilidade com dispositivos móveis
 ### *Tempo de resposta
 
+
 # Caso de uso
+
 ![Caso de uso](https://github.com/user-attachments/assets/0ff6849b-042f-4cdd-b363-4c6ec137b649)
 
 ## Professor:
@@ -32,7 +34,10 @@
 ### Recebe informações sobre o rendimento do aluno;
 ### Recebe informações sobre reuniões e eventos escolares.
 
-# Ação com início pela escola
+
+
+# Diagrama de atividade- Ação com início pela escola
+
 ![Escola](https://github.com/user-attachments/assets/cf61bd0d-1e2b-46d7-9e27-cee3076423b0)
 
 ## Docente:
