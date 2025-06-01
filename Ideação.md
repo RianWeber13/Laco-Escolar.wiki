@@ -63,3 +63,19 @@
 ### 4. Entrega atividades e avaliações;
 ### 5. Recebe bilhete da reunião;
 ### 6. Entrega bilhete para o responsável.
+
+# Diagrama de atividade- Ação com início pelos pais
+
+![Reponsáveis](https://github.com/user-attachments/assets/76a006fb-49e1-43db-ace9-4dcfbef45857)
+
+## Responsáveis:
+### 1. Vai até a escola;
+### 2. Confirma ser responsável;
+### 3. Solicita feedbacks;
+### 4. Recebe feedbacks e orientações.
+
+## Docente:
+### 1. Recepciona.
+### 2. Solicita informações do responsável;
+### 3. Verifica registros do aluno;
+### 4. Informa feedbacks.
