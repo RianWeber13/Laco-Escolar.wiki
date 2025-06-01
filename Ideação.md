@@ -16,45 +16,45 @@
 ### *Compatibilidade com dispositivos móveis
 ### *Tempo de resposta
 
-#Caso de uso
+# Caso de uso
 ![Caso de uso](https://github.com/user-attachments/assets/0ff6849b-042f-4cdd-b363-4c6ec137b649)
 
-##Professor:
-###Informa sobre reuniões e eventos escolares aos alunos e responsáveis;
-###Informa o rendimento do aluno aos responsáveis;
-###Aplica atividades e avaliações para os alunos.
+## Professor:
+### Informa sobre reuniões e eventos escolares aos alunos e responsáveis;
+### Informa o rendimento do aluno aos responsáveis;
+### Aplica atividades e avaliações para os alunos.
 
-##Aluno:
-###Recebe e informa sobre reuniões e eventos escolares aos seus responsáveis;
-###Faz suas atividades e avaliações e deveres escolares.
+## Aluno:
+### Recebe e informa sobre reuniões e eventos escolares aos seus responsáveis;
+### Faz suas atividades e avaliações e deveres escolares.
 
-##Responsáveis:
-###Recebe informações sobre o rendimento do aluno;
-###Recebe informações sobre reuniões e eventos escolares.
+## Responsáveis:
+### Recebe informações sobre o rendimento do aluno;
+### Recebe informações sobre reuniões e eventos escolares.
 
-#Ação com início pela escola
+# Ação com início pela escola
 ![Escola](https://github.com/user-attachments/assets/cf61bd0d-1e2b-46d7-9e27-cee3076423b0)
 
-##Docente:
-###1. Efetua aulas com conteúdos;
-###2. Desenvolve atividades e avaliações;
-###3. Informa datas das atividades e avaliações;
-###4. Recebe atividades e avaliações;
-###5. Corrige;
-###6. Marca reunião;
-###7. Recepciona responsáveis;
-###8. Entrega notas;
-###9. Efetua feedback do rendimento do aluno.
+## Docente:
+### 1. Efetua aulas com conteúdos;
+### 2. Desenvolve atividades e avaliações;
+### 3. Informa datas das atividades e avaliações;
+### 4. Recebe atividades e avaliações;
+### 5. Corrige;
+### 6. Marca reunião;
+### 7. Recepciona responsáveis;
+### 8. Entrega notas;
+### 9. Efetua feedback do rendimento do aluno.
 
-##Responsável:
-###1. Recebe o informativo da reunião;
-###2. Vai até a escola;
-###3. Recebe notas e feedbacks.
+## Responsável:
+### 1. Recebe o informativo da reunião;
+### 2. Vai até a escola;
+### 3. Recebe notas e feedbacks.
 
-##Discente:
-###1. Participa das aulas;
-###2. Estuda conteúdo apresentado;
-###3. Realiza atividades e avaliações;
-###4. Entrega atividades e avaliações;
-###5. Recebe bilhete da reunião;
-###6. Entrega bilhete para o responsável.
+## Discente:
+### 1. Participa das aulas;
+### 2. Estuda conteúdo apresentado;
+### 3. Realiza atividades e avaliações;
+### 4. Entrega atividades e avaliações;
+### 5. Recebe bilhete da reunião;
+### 6. Entrega bilhete para o responsável.
