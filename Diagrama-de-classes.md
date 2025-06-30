@@ -70,7 +70,7 @@
         -Pai pai
     }
 
- enum StatusComunicado {
+    enum StatusComunicado {
         PENDENTE
         APROVADO
         REJEITADO
