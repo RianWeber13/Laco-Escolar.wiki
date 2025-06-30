@@ -76,33 +76,7 @@
         -String url
     }
 
-    enum StatusComunicado {
-        PENDENTE
-        APROVADO
-        REJEITADO
-    }
-
-    Pessoa <|-- Usuario : herda
-    Usuario <|-- Pai : herda
-    Usuario <|-- Professor : herda
-    Usuario <|-- Coordenador : herda
-
-    Pai "1" -- "*" Filho : é pai de
-    Pai "1" -- "*" Mensagem : envia/recebe
-    Professor "1" -- "*" Mensagem : envia/recebe
-    Coordenador "1" -- "*" Mensagem : envia/recebe
-
-    Professor "1" -- "*" Turma : leciona em
-    Turma "1" -- "*" Aluno : contém
-    Aluno "1" -- "1" Pai : tem pai
-    Aluno "1" -- "1" Turma : pertence a
-
-    Professor "1" -- "*" Comunicado : cria
-    Coordenador "1" -- "*" Comunicado : aprova/cria
-    Comunicado "1" -- "*" Turma : para
-    Comunicado "1" -- "*" Arquivo : anexa
-
-    Mensagem "1" -- "*" Arquivo : anexa
+   
 
 ## Abaixo a imagem do nosso diagrama de classe produzido.
 ![Laço DiagramaClasse](https://github.com/user-attachments/assets/189be4d7-5fa1-464b-9a25-ca6b104ec7be)
