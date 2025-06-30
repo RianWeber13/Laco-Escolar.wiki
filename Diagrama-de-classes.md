@@ -1,4 +1,4 @@
-Diagrama de classes
+## Segue o modelo do nosso diagrama de classes para o sistema laço escolar.
 
     class Pessoa {
         -String nome
@@ -103,3 +103,6 @@ Diagrama de classes
     Comunicado "1" -- "*" Arquivo : anexa
 
     Mensagem "1" -- "*" Arquivo : anexa
+
+## Abaixo a imagem do nosso diagrama de classe produzido.
+![Laço DiagramaClasse](https://github.com/user-attachments/assets/189be4d7-5fa1-464b-9a25-ca6b104ec7be)
