@@ -70,10 +70,10 @@
         -Pai pai
     }
 
-    class Arquivo {
-        -String nomeArquivo
-        -String tipoArquivo
-        -String url
+ enum StatusComunicado {
+        PENDENTE
+        APROVADO
+        REJEITADO
     }
 
    
