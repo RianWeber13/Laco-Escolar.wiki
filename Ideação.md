@@ -79,3 +79,111 @@
 ### 2. Solicita informações do responsável;
 ### 3. Verifica registros do aluno;
 ### 4. Informa feedbacks.
+
+
+# Diagrama de Classe
+
+
+![WhatsApp Image 2025-07-28 at 11 44 30](https://github.com/user-attachments/assets/7abc7b37-6d08-4505-b4d7-4a58a4f80c9b)
+
+
+
+## Classe Instituição
+* Descrição: Representa a escola ou unidade educacional.
+* Por que existe: Para agrupar pessoas pertencentes a uma unidade escolar.
+* Relacionamentos:
+1. Com a classe Pessoa (1..:1..): A instituição é composta por várias pessoas.
+
+## Classe Pessoa
+* Descrição: Representa qualquer pessoa envolvida no sistema. Contém informações pessoais.
+* Por que existe: Para evitar repetição de atributos comuns e permitir herança de informações básicas como nome, CPF, e-mail etc.
+* Relacionamentos:
+1. Pessoa é superclasse de Aluno, Responsável, Professor e Coordenador.
+2. Com a classe Instituição (1..:1..): Cada instituição pode conter várias pessoas.
+
+##Classe Aluno
+* Descrição: Representa um estudante vinculado a uma turma e responsável.
+* Por que existe: Para manter informações específicas de alunos e integrá-los ao ambiente escolar.
+* Relacionamentos:
+1. Herda da classe Pessoa.
+2. Com a classe Turma (1:1..*): Cada aluno participa de exatamente uma turma
+3. Com a classe Responsável (1:1..*): Um aluno pode ter apenas um responsável.
+4. Com a classe Disciplina (1..:1..): Um aluno cursa várias disciplinas.
+
+## Classe Responsável
+* Descrição: Pessoa responsável legal por um ou mais alunos.
+* Por que existe: Para representar pais ou tutores que acompanham e interagem com a vida escolar do aluno.
+* Relacionamentos:
+1. Herda da classe Pessoa.
+2. Com a classe Alunos (1..*:1): Um responsável pode acompanhar mais de um aluno.
+3. Com a classe Notificação (0..:1..): O responsável pode enviar e receber notificações de comunicados.
+
+
+## Classe Professor
+* Descrição: Representa o docente que leciona disciplinas para turmas.
+* Por que existe: Para estruturar os vínculos entre ensino, turmas e comunicado.
+* Relacionamentos:
+1. Herda da classe Pessoa.
+2. Com a classe Disciplinas (1..*:1): Um professor pode administrar uma ou mais turmas
+3. Com a classe Carga Horária (1..*: 1): Um professor possui uma ou mais carga horária de disciplinas.
+4. Com a classe Disciplina (1:1): O professor está vinculado a uma disciplina.
+5. Com a classe Comunicado (0..:0..) O professor pode realizar nenhum ou vários comunicados.
+
+## Classe Coordenador
+* Descrição: Representa a gestão pedagógica da instituição.
+* Por que existe: Para gerenciar comunicados, aprovações e organização institucional.
+* Relacionamentos:
+1. Herda da classe Pessoa.
+2. Com a classe Comunicado (0..*:0..1) O coordenador pode realizar e gerenciar nenhum ou vários comunicados.
+
+## Classe Turma
+* Descrição: Representa um agrupamento de alunos em um ano letivo.
+* Por que existe: Para estruturar o funcionamento das aulas e alocação dos alunos.
+* Relacionamentos:
+1. Com a classe Alunos(1..*:1): Conta com a participação de um ou vários alunos.
+2. Com a classe Professor (1:1..*): Cada turma é administrada por um professor.
+3. Com a classe Disciplina (1..:1..): Cada turma pode possuir diversas disciplinas.
+
+
+
+## Classe Disciplina
+* Descrição: Matéria ou conteúdo curricular ministrado para uma turma.
+* Por que existe: Para organizar o conteúdo pedagógico.
+* Relacionamentos:
+1. Com a classe Professor(1..:1..): Uma disciplina sempre estará associada a um professor.
+2. Com a classe Turma(1..:1..): Uma disciplina pode conter em várias turmas.
+3. Com a classe Alunos (1..:1..): Uma disciplina está associada a vários alunos.
+4. Com a classe Carga Horária (1..:1..): Uma disciplina possui várias cargas horárias
+
+
+## Classe Carga Horária
+* Descrição: Representa a programação semanal de disciplinas.
+* Por que existe: Para definir dias, horários, professores e turmas das aulas.
+* Relacionamentos:
+1. Com a classe Disciplina (1:1..*): Uma carga horária pode conter uma disciplina.
+2. Com a classe Professor (1:1..*): Uma carga horária sempre estará ligada a um professor.
+3. Com a classe Turma (1:1..*): Uma carga horária pode conter uma turma.
+
+## Classe Comunicado
+* Descrição: Mensagem oficial gerada por professores ou coordenadores.
+* Por que existe: Para comunicar acontecimentos diários, eventos, avisos e informações importantes.
+* Relacionamentos:
+1. Com a classe Professor (0..1:1..*): Um comunicado pode ser gerado por um professor.
+2. Com a classe Coordenador (0..1:1..*): Um comunicado pode ser gerado por um coordenador.
+3. Com a classe Notificação (1:1..*) Todo comunicado gera uma notificação.
+4. Com a enumeração ComunicadoStatus (1:0..*):  Todo comunicado possui um status.
+
+
+## Classe Notificação
+* Descrição: Envio individual de um comunicado a uma pessoa.
+* Por que existe: Para registrar e garantir que a informação foi entregue ao destinatário.
+* Relacionamentos:
+1. Com a classe Comunicado (1*:0..*): Uma notificação precisa estar associada a um comunicado.
+2. Com a classe Pessoa (1:1..*): Possui um remetente e um destinatário, ambos do tipo Pessoa.
+
+
+## Enumeração ComunicadoStatus
+* Descrição: Define os estados de um comunicado.
+* Por que existe: Para classificar o comunicado como Pendente, Aprovado ou Rejeitado.
+* Relacionamentos: 
+1. Com a classe Comunicado(1:0..*): Associado à classe Comunicado para indicar seu estado atual.
