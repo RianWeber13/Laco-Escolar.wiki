@@ -101,7 +101,7 @@
 1. Pessoa é superclasse de Aluno, Responsável, Professor e Coordenador.
 2. Com a classe Instituição (1..:1..): Cada instituição pode conter várias pessoas.
 
-##Classe Aluno
+## Classe Aluno
 * Descrição: Representa um estudante vinculado a uma turma e responsável.
 * Por que existe: Para manter informações específicas de alunos e integrá-los ao ambiente escolar.
 * Relacionamentos:
